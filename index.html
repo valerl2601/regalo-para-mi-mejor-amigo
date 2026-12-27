@@ -1,0 +1,332 @@
+
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <title>Para mi mejor amigo</title>
+
+  <link rel="stylesheet" href="style.css">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+  <link href="https://fonts.googleapis.com/css2?family=Caveat:wght@400;500;600;700&family=Cormorant+Garamond:wght@400;500;600;700&family=DM+Sans:wght@300;400;500;600&display=swap" rel="stylesheet">
+</head>
+
+<body>
+
+  <div class="background"></div>
+  <div class="grain"></div>
+
+  <!-- MÚSICA -->
+
+  <audio id="music" loop>
+  <source src="cancion.mp3" type="audio/mpeg">
+</audio>
+
+  <button class="music-button" id="musicButton">
+    ♫ Música OFF
+  </button>
+
+
+  <!-- PORTADA -->
+
+  <section class="cover" id="cover">
+
+    <div class="cover-content">
+
+      <p class="small-label">UN PEQUEÑO ALBUM DE RECUERDOS</p>
+
+      <h1>
+        un poquito<br>
+        de <span>nuestra amistad.</span>
+      </h1>
+
+      <div class="cover-line"></div>
+
+      <p class="cover-description">
+        Un regalo para hermes jungkook ozuna 🗣️
+      </p>
+
+      <p class="cover-date handwritten">
+        hecho con mucho cariño
+      </p>
+
+      <button class="start-button" id="startButton">
+        COMENZAR RECORRIDO ↗
+      </button>
+
+    </div>
+
+    <div class="cover-decoration decoration-one">✳</div>
+    <div class="cover-decoration decoration-two">♡</div>
+    <div class="cover-decoration decoration-three">✦</div>
+
+  </section>
+
+
+  <!-- RECORRIDO -->
+
+  <main class="journey hidden" id="journey">
+
+    <header class="journey-header">
+
+      <p class="small-label">PRIMERA PARTE · NUESTROS RECUERDOS</p>
+
+      <div class="header-decoration">✳</div>
+
+    </header>
+
+
+    <!-- LÍNEA DEL TIEMPO -->
+
+    <section class="timeline">
+
+      <!-- FOTO 1 -->
+
+      <article class="memory left">
+
+        <div class="memory-card">
+
+          <span class="memory-number">01 / 08</span>
+
+          <div class="photo-frame">
+            <img src="foto-1.jpg" alt="Nuestro recuerdo 1">
+            <span class="photo-tape"></span>
+          </div>
+
+          <p class="memory-date handwritten">un día para recordar...</p>
+
+          <h3>Un comienzo.</h3>
+
+          <p class="memory-caption">
+            Ya nos conociamos desde antes, y el hecho que te hubiera invitado a mis XV era porque ya te consideraba uno de mis amigos más cercanos
+          </p>
+
+        </div>
+
+      </article>
+
+
+      <!-- FOTO 2 -->
+
+      <article class="memory right">
+
+        <div class="memory-card">
+
+          <span class="memory-number">02 / 08</span>
+
+          <div class="photo-frame tilted">
+            <img src="foto-2.jpeg" alt="Nuestro recuerdo 2">
+            <span class="photo-tape"></span>
+          </div>
+
+          <p class="memory-date handwritten">entre tantas cosas...</p>
+
+          <p class="memory-caption">
+           Porque quien diria que el hecho que tuviera que almorzar en la academia nos haria más cercanos
+          </p>
+
+        </div>
+
+      </article>
+
+
+      <!-- FOTO 3 -->
+
+      <article class="memory left">
+
+        <div class="memory-card">
+
+          <span class="memory-number">03 / 08</span>
+
+          <div class="photo-frame">
+            <img src="foto-3.jpeg" alt="Nuestro recuerdo 3">
+            <span class="photo-tape"></span>
+          </div>
+
+          <h3>Cada presentación</h3>
+
+          <p class="memory-caption">
+            Compartir escenario contigo es increible
+          </p>
+
+        </div>
+
+      </article>
+
+
+      <!-- FOTO 4 -->
+
+      <article class="memory right">
+
+        <div class="memory-card">
+
+          <span class="memory-number">04 / 08</span>
+
+          <div class="photo-frame tilted">
+            <img src="foto-4.jpeg" alt="Nuestro recuerdo 4">
+            <span class="photo-tape"></span>
+          </div>
+
+        </div>
+
+      </article>
+
+
+      <!-- FOTO 5 -->
+
+      <article class="memory left">
+
+        <div class="memory-card">
+
+          <span class="memory-number">05 / 08</span>
+
+          <div class="photo-frame">
+            <img src="foto-5.jpeg" alt="Nuestro recuerdo 5">
+            <span class="photo-tape"></span>
+          </div>
+
+        </div>
+
+      </article>
+
+
+      <!-- FOTO 6 -->
+
+      <article class="memory right">
+
+        <div class="memory-card">
+
+          <span class="memory-number">06 / 08</span>
+
+          <div class="photo-frame tilted">
+            <img src="foto-6.jpeg" alt="Nuestro recuerdo 6">
+            <span class="photo-tape"></span>
+          </div>
+
+        </div>
+
+      </article>
+
+
+      <!-- FOTO 7 -->
+
+      <article class="memory left">
+
+        <div class="memory-card">
+
+          <span class="memory-number">07 / 08</span>
+
+          <div class="photo-frame">
+            <img src="foto-7.jpeg" alt="Nuestro recuerdo 7">
+            <span class="photo-tape"></span>
+          </div>
+
+          <p class="memory-date handwritten">y todavía quedan...</p>
+
+          <h3>Más recuerdos.</h3>
+
+          </p>
+
+        </div>
+
+      </article>
+
+
+      <!-- FOTO 8 -->
+
+      <article class="memory right">
+
+        <div class="memory-card">
+
+          <span class="memory-number">08 / 08</span>
+
+          <div class="photo-frame tilted">
+            <img src="foto-8.jpg" alt="Nuestro recuerdo 8">
+            <span class="photo-tape"></span>
+          </div>
+
+          <p class="memory-date handwritten">Gracias por este año</p>
+
+          <h3>Gracias por ser mi mejor amigo</h3>
+
+        </div>
+
+      </article>
+
+    </section>
+
+
+    <!-- FINAL DEL RECORRIDO -->
+
+    <div class="journey-ending">
+
+      <div class="ending-line"></div>
+
+      <p class="handwritten ending-text">
+        y entre tantos recuerdos, siempre hay algo que quiero decirte...
+      </p>
+
+      <button class="letter-button" id="letterButton">
+        HAY ALGO MÁS PARA TI
+      </button>
+
+    </div>
+
+  </main>
+
+
+  <!-- MINI CARTA -->
+
+  <section class="letter-section hidden" id="letterSection">
+
+    <div class="letter-paper">
+
+      <div class="letter-top">
+        <span>Regalo de fin de año · 31/12/2026</span>
+        <span>♡</span>
+      </div>
+
+      <div class="letter-decoration">✳</div>
+
+      <p class="handwritten letter-greeting">
+        Para ti...
+      </p>
+
+      <h2>Unas últimas palabras.</h2>
+
+      <div class="letter-divider">✦ · · · ✦</div>
+
+      <div class="letter-content">
+
+        <p>
+         Es curioso como todo comenzo pidiendote consejo de que hacer con mi relación, despues comenzamos a tener un daily chat, hablando de cosas "tontas" como Epic, o Digital Circus, pero desde esas cosas sencillas, pudimos empezar a conocernos más. Toda la vida desee un hermano mayor, porque siempre me vi la que tenia que ser el ejemplo y la que cuida, pero tambien queria saber que se sentia ser cuidada sin tener obligación, y ese fuiste, tu, asi que desde lo sencillo, gracias por ser mi mejor amigo, mi hermano, mi confidente, y la persona con la que puedo reir, pero despues estar pensando por alguna frase que dijiste, valoro cada momento de este año, gracias por cada abrazo, por cada sonrisa, por cada molestada jsjsjs. Espero que puedas cumplir todas tus metas porque eres una persona increible con un gran corazón, siempre estaré agradecida de poder llamarte mejor amigo, y porque tengo el mejor amigo de todos 🗣️. Espero que nuestra amistad dure muchos muchos muchos años más. 
+        </p>
+
+      </div>
+
+      <p class="handwritten letter-goodbye">
+        Con mucho cariño,
+      </p>
+
+      <p class="letter-signature">
+        Lilo, tu mejor amiga 🗣️
+      </p>
+
+
+    </div>
+
+    <p class="final-message handwritten">
+      algunos recuerdos nunca se van, y siempre habra espacio para muchos más 
+    </p>
+
+  </section>
+
+
+  <script src="script.js"></script>
+
+</body>
+</html>
